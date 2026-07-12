@@ -1,0 +1,13 @@
+Region,Segment,total_orders,return_rate_pct
+West,Consumer,1382,21.64
+East,Consumer,1421,20.9
+West,Corporate,809,20.64
+East,Corporate,844,20.38
+South,Consumer,1033,20.23
+South,Corporate,619,20.19
+Central,Consumer,1261,20.06
+West,Home Office,528,19.89
+East,Home Office,520,19.23
+South,Home Office,360,18.33
+Central,Corporate,761,17.08
+Central,Home Office,456,15.13

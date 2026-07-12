@@ -1,0 +1,629 @@
+Ship Mode,Segment,Region,Category,Sub-Category,Sales,Quantity,Discount,Profit,Order to Ship Days,Return_Risk_Score,Predicted_Return
+Standard Class,Home Office,West,Technology,Machines,8702.25,11,0.8,-3132.81,7,0.93561363,1
+Standard Class,Home Office,West,Technology,Machines,18504.44,13,0.6,-4441.07,4,0.9301964,1
+Second Class,Consumer,West,Furniture,Bookcases,8371.62,11,0.4,-1590.61,3,0.9286923,1
+Standard Class,Corporate,South,Technology,Copiers,14997.71,12,0.5,-2699.59,4,0.9278583,1
+Standard Class,Corporate,West,Technology,Accessories,8993.8,7,0.6,-2158.51,3,0.9253836,1
+Standard Class,Corporate,East,Furniture,Furnishings,8760.13,13,0.8,-3766.86,4,0.92503226,1
+Standard Class,Consumer,South,Furniture,Bookcases,3599.71,7,0.6,-1115.91,7,0.9221618,1
+Standard Class,Corporate,West,Technology,Copiers,8857.3,10,0.8,-3188.63,5,0.9209881,1
+Second Class,Corporate,South,Furniture,Tables,4897.78,10,0.7,-1812.18,3,0.90980905,1
+Standard Class,Consumer,West,Furniture,Bookcases,2051.92,8,0.5,-512.98,6,0.884184,1
+Standard Class,Consumer,East,Office Supplies,Binders,95.12,2,0.7,-22.83,5,0.879203,1
+First Class,Corporate,East,Furniture,Bookcases,2426.0,6,0.8,-1043.18,1,0.87884134,1
+Standard Class,Corporate,East,Furniture,Bookcases,6856.47,13,0.7,-2536.89,3,0.87687296,1
+Standard Class,Home Office,East,Technology,Machines,15246.76,12,0.4,-1829.61,5,0.87597835,1
+Standard Class,Consumer,West,Furniture,Bookcases,1315.29,10,0.6,-407.74,6,0.87387294,1
+First Class,Consumer,Central,Furniture,Bookcases,3633.21,8,0.8,-1562.28,1,0.8652798,1
+Second Class,Corporate,West,Furniture,Furnishings,5160.33,12,0.6,-1599.7,4,0.8637956,1
+Standard Class,Corporate,Central,Furniture,Bookcases,5949.13,12,0.6,-1844.23,6,0.8619936,1
+Standard Class,Corporate,West,Technology,Accessories,13091.93,11,0.5,-2356.55,5,0.8614561,1
+Standard Class,Consumer,West,Furniture,Bookcases,7097.58,12,0.2,-496.83,5,0.86127293,1
+Standard Class,Consumer,East,Furniture,Bookcases,8774.69,11,0.15,-350.99,5,0.85727215,1
+First Class,Consumer,Central,Office Supplies,Art,334.59,8,0.8,-100.38,1,0.8536859,1
+Standard Class,Consumer,West,Furniture,Bookcases,8914.98,13,0.3,-1158.95,3,0.8499024,1
+Standard Class,Corporate,Central,Technology,Machines,6039.48,7,0.8,-2174.21,5,0.84517133,1
+First Class,Corporate,Central,Furniture,Bookcases,6565.31,10,0.7,-2429.16,1,0.840325,1
+Same Day,Consumer,West,Technology,Phones,1088.97,11,0.5,-196.01,0,0.8382383,1
+Standard Class,Consumer,West,Furniture,Tables,3709.64,10,0.5,-927.41,4,0.8379724,1
+First Class,Corporate,East,Office Supplies,Supplies,1247.43,14,0.5,-149.69,2,0.83606285,1
+Standard Class,Consumer,Central,Furniture,Bookcases,4636.78,6,0.2,-324.57,7,0.8320397,1
+Standard Class,Consumer,East,Office Supplies,Storage,1208.05,12,0.5,-144.97,3,0.83125764,1
+Second Class,Consumer,West,Furniture,Tables,3507.39,10,0.15,-140.3,3,0.8307731,1
+First Class,Consumer,Central,Furniture,Chairs,7198.96,11,0.5,-1799.74,1,0.8270576,1
+Standard Class,Consumer,East,Furniture,Tables,7528.01,11,0.4,-1430.32,3,0.8267257,1
+Second Class,Consumer,West,Furniture,Bookcases,5149.03,10,0.6,-1596.2,2,0.82460105,1
+Second Class,Consumer,Central,Technology,Machines,18010.97,14,0.8,-6483.95,3,0.82310086,1
+Same Day,Corporate,West,Technology,Phones,2919.18,13,0.3,-175.15,0,0.82235944,1
+Standard Class,Corporate,South,Furniture,Bookcases,3632.53,12,0.2,-254.28,3,0.81885976,1
+Standard Class,Home Office,East,Office Supplies,Fasteners,52.47,2,0.7,-12.59,4,0.8135996,1
+Second Class,Corporate,South,Furniture,Furnishings,2940.71,8,0.8,-1264.51,4,0.81143,1
+Standard Class,Consumer,Central,Furniture,Bookcases,1372.94,12,0.4,-260.86,6,0.8109902,1
+First Class,Home Office,Central,Office Supplies,Storage,59.62,8,0.7,-14.31,2,0.8100123,1
+Standard Class,Corporate,East,Furniture,Furnishings,8145.86,12,0.2,-570.21,7,0.8038581,1
+Standard Class,Corporate,South,Furniture,Bookcases,3850.87,14,0.6,-1193.77,6,0.80338395,1
+Standard Class,Consumer,East,Furniture,Bookcases,4129.1,7,0.15,-165.16,4,0.8025976,1
+Standard Class,Corporate,East,Office Supplies,Storage,810.77,10,0.6,-145.94,5,0.8013866,1
+Same Day,Consumer,East,Furniture,Bookcases,393.65,5,0.8,-169.27,0,0.8006887,1
+Standard Class,Consumer,West,Furniture,Bookcases,3076.84,10,0.5,-769.21,4,0.79943264,1
+Second Class,Corporate,East,Technology,Machines,14989.54,12,0.3,-899.37,4,0.79934204,1
+Standard Class,Consumer,East,Furniture,Bookcases,1859.09,5,0.2,-130.14,3,0.79694265,1
+Standard Class,Consumer,South,Office Supplies,Supplies,851.97,13,0.5,-102.24,6,0.795815,1
+Standard Class,Corporate,West,Furniture,Furnishings,3957.33,7,0.6,-1226.77,5,0.79552114,1
+Standard Class,Consumer,East,Office Supplies,Supplies,325.73,13,0.7,-78.18,7,0.7949489,1
+Standard Class,Consumer,East,Furniture,Tables,3440.16,10,0.2,-240.81,6,0.7934475,1
+Standard Class,Consumer,West,Furniture,Chairs,2744.55,8,0.2,-192.12,3,0.7922735,1
+Standard Class,Consumer,Central,Office Supplies,Binders,235.08,9,0.7,-56.42,4,0.7904701,1
+Standard Class,Consumer,Central,Office Supplies,Supplies,54.77,2,0.8,-16.43,3,0.79019,1
+Second Class,Corporate,Central,Furniture,Tables,1435.62,8,0.2,-100.49,2,0.78807694,1
+Second Class,Consumer,Central,Furniture,Bookcases,716.45,1,0.3,-93.14,2,0.78783906,1
+Second Class,Corporate,West,Technology,Phones,16710.17,12,0.3,-1002.61,2,0.7871527,1
+Standard Class,Consumer,West,Furniture,Tables,1037.73,4,0.8,-446.22,6,0.78663397,1
+Standard Class,Consumer,East,Furniture,Furnishings,1715.65,4,0.5,-428.91,7,0.78549576,1
+Standard Class,Consumer,Central,Furniture,Chairs,1981.0,4,0.3,-257.53,4,0.78542453,1
+Standard Class,Corporate,East,Office Supplies,Supplies,332.46,8,0.8,-99.74,3,0.78364855,1
+First Class,Home Office,South,Furniture,Tables,5815.82,9,0.7,-2151.85,2,0.78348076,1
+Standard Class,Consumer,East,Technology,Copiers,3742.26,7,0.6,-898.14,7,0.78334534,1
+Second Class,Home Office,East,Office Supplies,Labels,92.04,3,0.8,-27.61,4,0.782645,1
+Standard Class,Home Office,East,Technology,Phones,960.59,5,0.4,-115.27,5,0.7824024,1
+Second Class,Home Office,South,Technology,Phones,13264.56,10,0.8,-4775.24,2,0.7822647,1
+First Class,Corporate,South,Furniture,Tables,798.51,12,0.3,-103.81,1,0.7813187,1
+Same Day,Consumer,Central,Office Supplies,Binders,644.89,12,0.5,-77.39,0,0.78051966,1
+Standard Class,Consumer,South,Office Supplies,Envelopes,96.0,7,0.7,-23.04,5,0.7798067,1
+First Class,Consumer,Central,Furniture,Chairs,9722.54,13,0.4,-1847.28,2,0.7787351,1
+Standard Class,Consumer,Central,Furniture,Tables,969.13,11,0.2,-67.84,6,0.77459705,1
+Standard Class,Corporate,Central,Office Supplies,Supplies,49.18,1,0.8,-14.75,4,0.7733771,1
+Standard Class,Consumer,East,Office Supplies,Envelopes,889.14,11,0.5,-106.7,7,0.77310467,1
+Standard Class,Corporate,East,Office Supplies,Storage,865.18,13,0.8,-259.55,3,0.77227753,1
+Standard Class,Corporate,West,Furniture,Tables,2049.92,7,0.4,-389.48,6,0.7720809,1
+Standard Class,Consumer,South,Furniture,Tables,397.3,3,0.15,-15.89,3,0.7708359,1
+Standard Class,Consumer,East,Office Supplies,Storage,690.77,8,0.7,-165.78,5,0.7707859,1
+Standard Class,Consumer,East,Furniture,Bookcases,6770.67,10,0.2,-473.95,4,0.7642493,1
+Standard Class,Consumer,South,Furniture,Tables,3903.29,14,0.15,-156.13,3,0.7642109,1
+Standard Class,Consumer,West,Furniture,Bookcases,5021.63,13,0.4,-954.11,5,0.76385826,1
+Standard Class,Corporate,East,Furniture,Bookcases,2269.01,5,0.1,-22.69,6,0.7613942,1
+Standard Class,Consumer,West,Furniture,Furnishings,486.67,6,0.5,-121.67,5,0.7612652,1
+Standard Class,Consumer,West,Office Supplies,Paper,861.0,14,0.4,-51.66,6,0.7611975,1
+Same Day,Corporate,East,Furniture,Bookcases,2357.33,4,0.3,-306.45,0,0.76095986,1
+Standard Class,Corporate,Central,Furniture,Tables,3463.29,8,0.15,-138.53,4,0.7596467,1
+Standard Class,Home Office,East,Furniture,Bookcases,600.0,8,0.5,-150.0,7,0.75920063,1
+Standard Class,Corporate,South,Furniture,Tables,1283.86,2,0.2,-89.87,5,0.7591972,1
+Standard Class,Consumer,West,Technology,Machines,1489.99,2,0.5,-268.2,5,0.7590441,1
+Standard Class,Corporate,Central,Furniture,Bookcases,7578.91,12,0.3,-985.26,7,0.7589336,1
+Standard Class,Consumer,Central,Furniture,Tables,583.6,1,0.5,-145.9,6,0.75739014,1
+Standard Class,Corporate,Central,Office Supplies,Paper,544.32,10,0.8,-163.3,7,0.7572159,1
+Standard Class,Corporate,Central,Technology,Copiers,13369.51,9,0.5,-2406.51,5,0.756748,1
+Standard Class,Home Office,West,Furniture,Bookcases,7389.01,10,0.2,-517.23,6,0.7558943,1
+First Class,Home Office,East,Technology,Copiers,156.15,1,0.8,-56.21,1,0.7555113,1
+Same Day,Corporate,South,Furniture,Tables,1375.62,5,0.7,-508.98,0,0.75368065,1
+Standard Class,Consumer,Central,Office Supplies,Art,325.15,4,0.5,-39.02,4,0.7533602,1
+Standard Class,Consumer,South,Furniture,Furnishings,7234.28,13,0.5,-1808.57,5,0.7530389,1
+Standard Class,Consumer,West,Furniture,Furnishings,1056.65,5,0.8,-454.36,7,0.75208783,1
+Standard Class,Consumer,East,Furniture,Chairs,2928.06,13,0.6,-907.7,4,0.75202334,1
+Standard Class,Consumer,South,Office Supplies,Paper,936.5,11,0.4,-56.19,6,0.75167626,1
+Second Class,Consumer,Central,Office Supplies,Fasteners,89.72,1,0.6,-16.15,3,0.7515032,1
+Standard Class,Home Office,West,Furniture,Chairs,2839.7,6,0.4,-539.54,6,0.75075674,1
+Standard Class,Consumer,Central,Furniture,Bookcases,4046.88,5,0.2,-283.28,3,0.7501941,1
+Standard Class,Consumer,Central,Furniture,Bookcases,3015.82,5,0.4,-573.01,6,0.74989855,1
+Standard Class,Corporate,South,Furniture,Chairs,2342.65,5,0.7,-866.78,3,0.74910593,1
+First Class,Consumer,Central,Furniture,Tables,9313.31,13,0.1,-93.13,1,0.7490149,1
+Standard Class,Consumer,West,Office Supplies,Supplies,284.72,4,0.8,-85.42,5,0.748944,1
+Standard Class,Home Office,East,Furniture,Bookcases,2477.83,6,0.5,-619.46,3,0.74878734,1
+Same Day,Home Office,Central,Furniture,Tables,1379.7,12,0.4,-262.14,0,0.74725276,1
+Standard Class,Consumer,East,Office Supplies,Art,286.36,5,0.6,-51.54,5,0.7442234,1
+Standard Class,Consumer,West,Technology,Accessories,4437.03,6,0.7,-1331.11,6,0.74390244,1
+Standard Class,Consumer,Central,Furniture,Bookcases,1007.26,3,0.15,-40.29,5,0.74364996,1
+Second Class,Consumer,East,Furniture,Tables,6103.22,13,0.4,-1159.61,3,0.74364996,1
+First Class,Consumer,South,Furniture,Chairs,2351.06,12,0.2,-164.57,1,0.7435318,1
+Standard Class,Consumer,Central,Furniture,Bookcases,9496.27,14,0.6,-2943.84,5,0.7431753,1
+First Class,Consumer,Central,Office Supplies,Supplies,79.94,1,0.8,-23.98,1,0.7431358,1
+Standard Class,Corporate,West,Technology,Accessories,4082.26,3,0.6,-979.74,6,0.7428647,1
+Second Class,Consumer,Central,Furniture,Tables,1615.98,3,0.4,-307.04,3,0.7423009,1
+Second Class,Consumer,West,Furniture,Chairs,5739.4,13,0.8,-2467.94,4,0.7421191,1
+Same Day,Corporate,East,Furniture,Chairs,1541.18,12,0.3,-200.35,0,0.74205065,1
+Standard Class,Consumer,South,Office Supplies,Envelopes,589.18,6,0.6,-106.05,7,0.7419327,1
+Standard Class,Corporate,West,Furniture,Chairs,239.01,2,0.2,-16.73,4,0.74092424,1
+Standard Class,Consumer,Central,Furniture,Furnishings,8808.3,12,0.1,-88.08,4,0.7396196,1
+Second Class,Consumer,West,Furniture,Chairs,2267.18,9,0.5,-566.79,3,0.7392144,1
+Second Class,Corporate,South,Technology,Phones,1843.4,2,0.7,-553.02,3,0.7387045,1
+Same Day,Consumer,East,Technology,Copiers,3701.32,10,0.7,-1110.4,0,0.7372969,1
+Standard Class,Consumer,South,Office Supplies,Envelopes,257.13,8,0.7,-61.71,6,0.73721564,1
+Standard Class,Consumer,Central,Office Supplies,Labels,224.96,3,0.8,-67.49,3,0.7356576,1
+First Class,Corporate,West,Office Supplies,Supplies,1053.42,13,0.6,-189.62,2,0.7344158,1
+Second Class,Corporate,South,Technology,Machines,16198.18,13,0.0,1943.78,2,0.73386985,1
+Standard Class,Consumer,Central,Furniture,Bookcases,5409.59,13,0.2,-378.67,6,0.7336925,1
+Standard Class,Corporate,West,Office Supplies,Envelopes,793.2,10,0.7,-190.37,6,0.7332189,1
+Standard Class,Consumer,West,Technology,Phones,1678.5,6,0.4,-201.42,5,0.7319323,1
+Standard Class,Consumer,Central,Office Supplies,Binders,270.87,4,0.5,-32.5,6,0.73157966,1
+Standard Class,Corporate,East,Furniture,Bookcases,8010.62,12,0.0,400.53,7,0.7313903,1
+Standard Class,Consumer,East,Furniture,Furnishings,1347.97,11,0.2,-94.36,5,0.7304828,1
+Standard Class,Corporate,East,Office Supplies,Fasteners,103.71,2,0.7,-24.89,6,0.7299224,1
+Standard Class,Consumer,West,Office Supplies,Art,105.67,2,0.6,-19.02,6,0.7296955,1
+Same Day,Consumer,South,Furniture,Tables,580.77,1,0.15,-23.23,0,0.7293959,1
+Standard Class,Corporate,Central,Office Supplies,Paper,723.77,9,0.5,-86.85,3,0.7286768,1
+Standard Class,Corporate,Central,Furniture,Bookcases,1873.83,8,0.3,-243.6,7,0.72773886,1
+First Class,Consumer,East,Furniture,Tables,1370.13,5,0.3,-178.12,2,0.7274435,1
+Second Class,Corporate,East,Technology,Accessories,12720.3,10,0.3,-763.22,4,0.72632694,1
+Standard Class,Home Office,East,Furniture,Bookcases,2963.66,10,0.4,-563.1,7,0.72615355,1
+Standard Class,Consumer,South,Furniture,Chairs,4121.81,12,0.4,-783.14,7,0.7245305,1
+Standard Class,Home Office,East,Office Supplies,Labels,986.23,11,0.8,-295.87,6,0.72186226,1
+Standard Class,Consumer,West,Furniture,Furnishings,1508.55,12,0.3,-196.11,5,0.72146183,1
+First Class,Corporate,South,Furniture,Chairs,2828.96,4,0.4,-537.5,2,0.7208927,1
+Standard Class,Corporate,West,Furniture,Bookcases,7533.51,12,0.15,-301.34,7,0.72066736,1
+Second Class,Consumer,West,Furniture,Furnishings,6295.29,12,0.15,-251.81,4,0.7192812,1
+First Class,Corporate,South,Technology,Copiers,9532.67,8,0.6,-2287.84,1,0.7185328,1
+First Class,Consumer,East,Furniture,Bookcases,6421.47,11,0.1,-64.21,1,0.71789175,1
+Standard Class,Home Office,South,Furniture,Tables,2530.26,13,0.15,-101.21,6,0.717888,1
+Standard Class,Consumer,West,Technology,Copiers,18627.32,12,0.4,-2235.28,7,0.7175533,1
+First Class,Consumer,West,Office Supplies,Binders,372.9,6,0.4,-22.37,1,0.7173171,1
+Same Day,Consumer,Central,Technology,Accessories,9293.17,14,0.8,-3345.54,0,0.7159971,1
+Standard Class,Consumer,West,Technology,Machines,2206.28,11,0.3,-132.38,5,0.7158161,1
+First Class,Corporate,East,Office Supplies,Art,612.0,10,0.6,-110.16,1,0.7158025,1
+Standard Class,Corporate,West,Furniture,Bookcases,2997.51,8,0.15,-119.9,7,0.7150182,1
+Standard Class,Consumer,Central,Technology,Phones,11257.83,14,0.6,-2701.88,5,0.71483755,1
+First Class,Consumer,East,Office Supplies,Labels,424.88,13,0.7,-101.97,2,0.7144999,1
+Standard Class,Consumer,South,Furniture,Tables,1737.02,11,0.3,-225.81,3,0.71369827,1
+Standard Class,Consumer,East,Office Supplies,Envelopes,383.16,4,0.6,-68.97,3,0.71366405,1
+First Class,Consumer,West,Furniture,Tables,5172.48,14,0.5,-1293.12,2,0.71270496,1
+Standard Class,Corporate,East,Furniture,Bookcases,2758.84,12,0.0,137.94,5,0.71192074,1
+Standard Class,Consumer,Central,Office Supplies,Supplies,381.53,7,0.8,-114.46,3,0.71023154,1
+Standard Class,Corporate,East,Furniture,Bookcases,1336.78,8,0.15,-53.47,6,0.7096452,1
+Standard Class,Consumer,West,Furniture,Tables,6387.71,11,0.0,319.39,7,0.70866007,1
+Standard Class,Consumer,West,Furniture,Chairs,1708.31,8,0.2,-119.58,3,0.70824486,1
+Standard Class,Consumer,East,Office Supplies,Supplies,325.01,4,0.6,-58.5,3,0.70609266,1
+Same Day,Corporate,West,Furniture,Bookcases,1918.15,10,0.3,-249.36,0,0.70580846,1
+Second Class,Corporate,Central,Furniture,Bookcases,3856.23,6,0.5,-964.06,4,0.7052748,1
+First Class,Corporate,East,Office Supplies,Labels,496.22,6,0.8,-148.87,1,0.70520324,1
+Standard Class,Corporate,South,Furniture,Tables,3900.13,6,0.2,-273.01,3,0.70507437,1
+Standard Class,Corporate,Central,Office Supplies,Art,639.46,9,0.7,-153.47,6,0.70382327,1
+Standard Class,Corporate,Central,Furniture,Tables,1566.94,9,0.1,-15.67,6,0.70247495,1
+Second Class,Consumer,Central,Furniture,Tables,3373.69,5,0.3,-438.58,4,0.7019509,1
+Standard Class,Consumer,Central,Office Supplies,Binders,1004.77,12,0.6,-180.86,7,0.7017268,1
+First Class,Consumer,East,Furniture,Tables,5255.12,9,0.3,-683.17,2,0.70157325,1
+Standard Class,Consumer,East,Office Supplies,Paper,61.84,1,0.6,-11.13,6,0.70095485,1
+Standard Class,Corporate,West,Furniture,Chairs,1669.98,8,0.1,-16.7,4,0.70054096,1
+Standard Class,Corporate,East,Furniture,Tables,524.47,5,0.1,-5.24,6,0.7004965,1
+Standard Class,Consumer,Central,Furniture,Bookcases,1313.41,3,0.1,-13.13,7,0.69933575,1
+Standard Class,Corporate,South,Furniture,Chairs,6571.38,8,0.2,-460.0,6,0.6989238,1
+Second Class,Consumer,East,Furniture,Furnishings,697.97,2,0.5,-174.49,4,0.6989188,1
+Same Day,Consumer,Central,Furniture,Tables,733.71,1,0.3,-95.38,0,0.6985751,1
+Standard Class,Corporate,Central,Office Supplies,Storage,191.35,8,0.8,-57.4,7,0.69809794,1
+Standard Class,Consumer,East,Furniture,Furnishings,2556.35,5,0.3,-332.33,4,0.6980775,1
+Standard Class,Consumer,South,Furniture,Tables,5300.19,11,0.1,-53.0,6,0.69584966,1
+Standard Class,Consumer,Central,Technology,Accessories,5542.11,13,0.8,-1995.16,3,0.69530505,1
+First Class,Corporate,West,Technology,Phones,13898.29,11,0.8,-5003.38,1,0.69340545,1
+First Class,Corporate,East,Technology,Phones,1842.32,12,0.4,-221.08,2,0.69269073,1
+Standard Class,Consumer,East,Furniture,Chairs,4054.7,5,0.1,-40.55,5,0.69184285,1
+First Class,Corporate,Central,Office Supplies,Envelopes,151.94,14,0.7,-36.47,1,0.6911959,1
+Standard Class,Corporate,Central,Office Supplies,Fasteners,255.97,3,0.6,-46.07,3,0.69018763,1
+Second Class,Consumer,Central,Office Supplies,Supplies,528.64,7,0.6,-95.16,2,0.690179,1
+Standard Class,Consumer,South,Office Supplies,Labels,388.05,14,0.6,-69.85,6,0.6899768,1
+First Class,Corporate,Central,Office Supplies,Fasteners,472.16,6,0.7,-113.32,1,0.6897736,1
+Standard Class,Consumer,East,Office Supplies,Envelopes,364.04,6,0.4,-21.84,4,0.6893061,1
+Standard Class,Consumer,Central,Office Supplies,Paper,239.61,7,0.6,-43.13,6,0.68916684,1
+Standard Class,Corporate,East,Furniture,Furnishings,4708.77,7,0.4,-894.67,3,0.68884534,1
+Standard Class,Corporate,East,Furniture,Furnishings,646.08,1,0.4,-122.76,5,0.6887109,1
+Second Class,Consumer,South,Office Supplies,Labels,822.52,9,0.6,-148.05,3,0.6880732,1
+Second Class,Consumer,Central,Office Supplies,Art,195.16,4,0.4,-11.71,3,0.6876624,1
+First Class,Consumer,South,Office Supplies,Storage,899.92,12,0.5,-107.99,1,0.68709767,1
+Standard Class,Consumer,East,Office Supplies,Envelopes,636.56,8,0.8,-190.97,4,0.68695074,1
+Standard Class,Home Office,East,Furniture,Tables,1419.59,3,0.4,-269.72,4,0.68647826,1
+Standard Class,Consumer,West,Office Supplies,Binders,532.65,6,0.4,-31.96,6,0.6863492,1
+Standard Class,Corporate,East,Furniture,Chairs,458.53,4,0.1,-4.59,6,0.68625593,1
+Same Day,Consumer,East,Office Supplies,Binders,966.8,12,0.6,-174.02,0,0.6861591,1
+Standard Class,Corporate,West,Technology,Machines,11337.61,10,0.0,1360.51,5,0.6857152,1
+Second Class,Consumer,West,Technology,Phones,926.14,2,0.7,-277.84,3,0.68567634,1
+Standard Class,Corporate,Central,Furniture,Bookcases,3506.22,6,0.1,-35.06,3,0.6851394,1
+Standard Class,Consumer,East,Technology,Machines,1716.04,1,0.0,205.92,4,0.6851263,1
+Second Class,Corporate,South,Technology,Machines,2695.72,2,0.3,-161.74,3,0.68360454,1
+Standard Class,Corporate,South,Furniture,Chairs,678.47,10,0.1,-6.78,6,0.68354225,1
+Second Class,Consumer,West,Office Supplies,Envelopes,404.3,5,0.5,-48.52,3,0.68248314,1
+Second Class,Consumer,East,Furniture,Furnishings,6573.55,10,0.5,-1643.39,2,0.68222415,1
+First Class,Consumer,Central,Furniture,Bookcases,5595.25,8,0.2,-391.67,2,0.68139756,1
+Second Class,Corporate,East,Technology,Accessories,12994.95,9,0.0,1559.39,3,0.68014216,1
+Standard Class,Home Office,West,Office Supplies,Art,95.94,2,0.8,-28.78,7,0.67972606,1
+Standard Class,Consumer,West,Technology,Phones,712.4,1,0.3,-42.74,5,0.6792805,1
+First Class,Home Office,East,Furniture,Bookcases,7674.66,14,0.3,-997.71,1,0.67897546,1
+Standard Class,Corporate,South,Technology,Copiers,767.46,6,0.8,-276.29,3,0.67799026,1
+Standard Class,Consumer,Central,Office Supplies,Envelopes,614.78,6,0.4,-36.89,7,0.67787683,1
+First Class,Corporate,West,Furniture,Bookcases,176.86,1,0.7,-65.44,1,0.67769295,1
+Second Class,Corporate,South,Furniture,Bookcases,400.99,3,0.2,-28.07,3,0.6769866,1
+Second Class,Corporate,Central,Furniture,Bookcases,998.24,7,0.1,-9.98,3,0.6769319,1
+Second Class,Consumer,West,Office Supplies,Envelopes,380.87,10,0.4,-22.85,2,0.67637414,1
+Standard Class,Home Office,West,Furniture,Chairs,771.11,4,0.4,-146.51,5,0.6751348,1
+Standard Class,Consumer,Central,Office Supplies,Labels,151.01,6,0.4,-9.06,3,0.6748469,1
+Second Class,Corporate,Central,Furniture,Tables,4997.92,14,0.5,-1249.48,4,0.6745093,1
+Standard Class,Consumer,East,Technology,Accessories,1692.74,2,0.0,203.13,3,0.6744393,1
+Standard Class,Consumer,South,Furniture,Chairs,6102.13,12,0.15,-244.09,4,0.6743603,1
+Standard Class,Corporate,East,Office Supplies,Envelopes,1046.89,12,0.5,-125.63,7,0.67393917,1
+First Class,Consumer,South,Furniture,Bookcases,1526.87,4,0.1,-15.27,1,0.6727696,1
+Standard Class,Corporate,West,Office Supplies,Supplies,80.69,14,0.4,-4.84,3,0.6720326,1
+Standard Class,Consumer,Central,Office Supplies,Paper,57.28,2,0.5,-6.87,6,0.6712563,1
+Standard Class,Consumer,Central,Office Supplies,Art,282.13,3,0.2,16.93,3,0.67063904,1
+Standard Class,Corporate,South,Office Supplies,Envelopes,387.84,11,0.5,-46.54,7,0.67051756,1
+Standard Class,Home Office,Central,Furniture,Tables,5939.84,11,0.4,-1128.57,4,0.66931635,1
+Standard Class,Consumer,Central,Furniture,Furnishings,5265.45,9,0.4,-1000.44,3,0.6685458,1
+Second Class,Corporate,West,Technology,Machines,14910.73,13,0.0,1789.29,3,0.6684218,1
+Standard Class,Corporate,West,Furniture,Tables,2219.64,3,0.3,-288.55,3,0.66829884,1
+Standard Class,Consumer,South,Technology,Accessories,11627.89,14,0.6,-2790.69,4,0.6671815,1
+Standard Class,Consumer,Central,Furniture,Furnishings,2425.63,4,0.5,-606.41,7,0.6667733,1
+Standard Class,Corporate,South,Office Supplies,Fasteners,388.91,5,0.5,-46.67,6,0.66594976,1
+Standard Class,Consumer,Central,Office Supplies,Supplies,680.2,7,0.5,-81.62,5,0.66503775,1
+Standard Class,Consumer,West,Office Supplies,Storage,1078.9,14,0.4,-64.73,5,0.6645025,1
+Standard Class,Corporate,West,Furniture,Chairs,1074.51,9,0.3,-139.69,6,0.6644839,1
+Standard Class,Consumer,South,Office Supplies,Art,228.82,6,0.4,-13.73,7,0.6639618,1
+Standard Class,Consumer,West,Office Supplies,Storage,180.86,2,0.5,-21.7,7,0.6638729,1
+Standard Class,Home Office,East,Office Supplies,Labels,72.02,1,0.6,-12.96,5,0.66357327,1
+Standard Class,Corporate,Central,Technology,Phones,9458.2,11,0.6,-2269.97,7,0.663377,1
+Standard Class,Consumer,Central,Office Supplies,Storage,675.18,14,0.4,-40.51,3,0.66279125,1
+Standard Class,Consumer,South,Furniture,Bookcases,3029.77,4,0.15,-121.19,3,0.66263205,1
+Standard Class,Corporate,West,Office Supplies,Fasteners,544.82,8,0.8,-163.45,5,0.6608623,1
+Standard Class,Home Office,West,Technology,Accessories,9333.68,10,0.4,-1120.04,3,0.6598055,1
+Standard Class,Home Office,West,Furniture,Tables,3268.95,14,0.0,163.45,5,0.6596108,1
+Standard Class,Home Office,West,Office Supplies,Storage,763.15,14,0.4,-45.79,6,0.65916765,1
+Standard Class,Home Office,West,Furniture,Tables,1026.43,5,0.15,-41.06,3,0.65859765,1
+Standard Class,Consumer,West,Furniture,Furnishings,7193.12,13,0.4,-1366.69,7,0.6582388,1
+Standard Class,Home Office,South,Office Supplies,Binders,389.6,9,0.4,-23.38,3,0.6582261,1
+First Class,Consumer,West,Furniture,Bookcases,3220.8,7,0.2,-225.46,1,0.65819085,1
+Standard Class,Corporate,Central,Technology,Copiers,2306.69,11,0.8,-830.41,3,0.6576836,1
+Standard Class,Consumer,East,Office Supplies,Envelopes,278.79,11,0.4,-16.73,4,0.65768224,1
+Standard Class,Consumer,Central,Office Supplies,Fasteners,83.84,10,0.6,-15.09,3,0.65740937,1
+First Class,Consumer,South,Office Supplies,Binders,370.9,10,0.1,44.51,1,0.6572576,1
+Standard Class,Consumer,East,Furniture,Furnishings,9285.29,13,0.15,-371.41,6,0.6572426,1
+Standard Class,Corporate,West,Office Supplies,Labels,257.39,7,0.6,-46.33,3,0.65623647,1
+Same Day,Home Office,East,Office Supplies,Labels,812.15,10,0.8,-243.64,0,0.65579283,1
+Standard Class,Home Office,East,Technology,Machines,2866.37,6,0.3,-171.98,5,0.654986,1
+First Class,Corporate,East,Furniture,Bookcases,2083.6,10,0.1,-20.84,2,0.6542383,1
+Standard Class,Consumer,South,Furniture,Chairs,1808.04,3,0.1,-18.08,5,0.65390605,1
+Standard Class,Consumer,Central,Furniture,Chairs,2845.87,10,0.0,142.29,6,0.6521261,1
+Standard Class,Consumer,East,Furniture,Chairs,425.54,2,0.3,-55.32,7,0.6519367,1
+Standard Class,Home Office,East,Furniture,Tables,2182.54,3,0.3,-283.73,7,0.6518206,1
+Standard Class,Consumer,East,Office Supplies,Labels,599.73,6,0.4,-35.98,7,0.6517308,1
+Second Class,Corporate,South,Furniture,Tables,579.75,4,0.2,-40.58,4,0.6492647,1
+Standard Class,Consumer,West,Office Supplies,Binders,1280.36,13,0.3,0.0,3,0.64886236,1
+Second Class,Corporate,South,Furniture,Bookcases,8726.58,13,0.0,436.33,4,0.64838487,1
+Standard Class,Corporate,Central,Technology,Machines,14958.6,10,0.0,1795.03,3,0.64810616,1
+Standard Class,Consumer,East,Office Supplies,Binders,225.5,2,0.1,27.06,5,0.64810276,1
+Standard Class,Corporate,Central,Furniture,Tables,2305.33,10,0.0,115.27,5,0.64762425,1
+Second Class,Consumer,East,Furniture,Furnishings,1184.71,4,0.4,-225.09,3,0.64711344,1
+Standard Class,Consumer,East,Technology,Machines,11233.8,12,0.0,1348.06,7,0.6466265,1
+Standard Class,Consumer,South,Furniture,Tables,6522.91,12,0.0,326.15,3,0.64628875,1
+Second Class,Corporate,West,Furniture,Bookcases,7381.01,10,0.1,-73.81,4,0.64603955,1
+First Class,Consumer,East,Furniture,Chairs,2337.79,5,0.5,-584.45,1,0.6455306,1
+First Class,Consumer,Central,Office Supplies,Fasteners,838.1,12,0.7,-201.14,2,0.6445,1
+Standard Class,Corporate,Central,Furniture,Tables,1105.9,3,0.15,-44.24,6,0.64340466,1
+Standard Class,Corporate,East,Furniture,Furnishings,1133.51,2,0.3,-147.36,7,0.6427676,1
+Second Class,Consumer,Central,Office Supplies,Envelopes,955.98,12,0.4,-57.36,4,0.64241195,1
+Standard Class,Corporate,Central,Technology,Accessories,390.16,5,0.4,-46.82,6,0.6423884,1
+Second Class,Home Office,South,Furniture,Bookcases,667.34,1,0.2,-46.71,2,0.64218843,1
+Same Day,Corporate,Central,Furniture,Bookcases,2217.26,8,0.15,-88.69,0,0.64031315,1
+Standard Class,Consumer,West,Furniture,Bookcases,432.47,5,0.6,-134.07,3,0.6401505,1
+Standard Class,Consumer,East,Office Supplies,Paper,455.62,5,0.4,-27.34,3,0.63974774,1
+Standard Class,Consumer,Central,Office Supplies,Binders,1149.05,11,0.4,-68.94,5,0.63786,1
+Second Class,Corporate,South,Furniture,Bookcases,972.14,13,0.5,-243.04,4,0.63762563,1
+First Class,Consumer,West,Technology,Machines,1902.23,2,0.0,228.27,2,0.6373133,1
+Second Class,Consumer,East,Furniture,Chairs,3106.2,13,0.1,-31.06,3,0.63704294,1
+Same Day,Corporate,Central,Technology,Copiers,7714.2,13,0.4,-925.7,0,0.634217,1
+Second Class,Consumer,Central,Technology,Accessories,8053.99,7,0.2,0.0,3,0.634175,1
+First Class,Consumer,Central,Furniture,Tables,2511.53,14,0.0,125.58,1,0.63413686,1
+First Class,Corporate,South,Furniture,Tables,1406.36,3,0.15,-56.25,1,0.6340609,1
+Second Class,Consumer,South,Furniture,Chairs,10671.15,13,0.2,-746.98,4,0.63218427,1
+Standard Class,Consumer,East,Technology,Copiers,1825.14,2,0.0,219.02,5,0.63187426,1
+First Class,Consumer,Central,Furniture,Tables,6148.79,13,0.2,-430.42,1,0.6315769,1
+Standard Class,Consumer,Central,Technology,Machines,16568.46,14,0.0,1988.22,3,0.63151795,1
+Standard Class,Consumer,South,Furniture,Furnishings,3119.02,7,0.5,-779.76,4,0.6303205,1
+Standard Class,Home Office,West,Furniture,Bookcases,1894.06,5,0.15,-75.76,6,0.6302117,1
+Second Class,Consumer,West,Furniture,Chairs,451.07,7,0.15,-18.04,4,0.6293301,1
+Second Class,Corporate,West,Furniture,Chairs,3361.55,4,0.2,-235.31,4,0.62893295,1
+Standard Class,Home Office,West,Office Supplies,Labels,1258.44,12,0.3,0.0,3,0.62869245,1
+Standard Class,Corporate,East,Office Supplies,Envelopes,153.51,4,0.6,-27.63,6,0.6284715,1
+Standard Class,Consumer,South,Furniture,Furnishings,727.65,1,0.2,-50.94,5,0.6281509,1
+Standard Class,Corporate,Central,Technology,Machines,15001.65,12,0.0,1800.2,3,0.628029,1
+Standard Class,Consumer,Central,Furniture,Chairs,3162.24,9,0.15,-126.49,4,0.6278114,1
+Same Day,Consumer,Central,Technology,Accessories,424.88,1,0.15,12.75,0,0.6278034,1
+Second Class,Consumer,South,Office Supplies,Paper,896.17,14,0.8,-268.85,2,0.6277885,1
+Second Class,Corporate,Central,Furniture,Bookcases,4452.85,8,0.1,-44.53,2,0.62750304,1
+Second Class,Home Office,East,Office Supplies,Art,416.71,5,0.6,-75.01,2,0.62715995,1
+Standard Class,Corporate,South,Office Supplies,Envelopes,106.33,2,0.8,-31.9,4,0.62653255,1
+Second Class,Consumer,South,Furniture,Furnishings,1210.96,5,0.3,-157.42,3,0.6264547,1
+Standard Class,Consumer,South,Furniture,Chairs,1142.85,2,0.7,-422.85,5,0.62644213,1
+Standard Class,Corporate,South,Office Supplies,Storage,53.48,7,0.5,-6.42,3,0.62626106,1
+Standard Class,Corporate,South,Furniture,Furnishings,4165.39,11,0.2,-291.58,5,0.62570894,1
+Standard Class,Consumer,South,Office Supplies,Paper,116.84,9,0.4,-7.01,4,0.62509274,1
+First Class,Corporate,East,Office Supplies,Art,715.63,10,0.6,-128.81,1,0.62378806,1
+Second Class,Corporate,South,Furniture,Bookcases,3021.51,4,0.3,-392.8,2,0.62362933,1
+Second Class,Consumer,Central,Furniture,Chairs,1251.72,6,0.3,-162.72,2,0.62343764,1
+Standard Class,Consumer,South,Office Supplies,Labels,881.0,13,0.4,-52.86,4,0.62276465,1
+Standard Class,Corporate,Central,Furniture,Furnishings,534.09,1,0.1,-5.34,7,0.62266815,1
+Second Class,Consumer,West,Furniture,Bookcases,5282.45,11,0.0,264.12,4,0.62100595,1
+Same Day,Home Office,East,Office Supplies,Fasteners,578.7,6,0.5,-69.44,0,0.62098694,1
+Standard Class,Consumer,Central,Furniture,Tables,4519.88,7,0.1,-45.2,6,0.62094915,1
+First Class,Consumer,Central,Technology,Phones,572.32,2,0.15,17.17,2,0.6205316,1
+Second Class,Consumer,West,Furniture,Chairs,660.42,1,0.15,-26.42,4,0.62051386,1
+Second Class,Corporate,South,Furniture,Bookcases,6004.62,9,0.15,-240.18,3,0.62003654,1
+Standard Class,Home Office,East,Office Supplies,Labels,769.95,12,0.4,-46.2,4,0.61994076,1
+Second Class,Consumer,East,Office Supplies,Envelopes,294.5,6,0.5,-35.34,4,0.61967593,1
+Same Day,Home Office,Central,Office Supplies,Art,1083.76,11,0.5,-130.05,0,0.6194091,1
+Second Class,Corporate,South,Furniture,Chairs,1790.35,7,0.15,-71.61,4,0.61914307,1
+Standard Class,Consumer,East,Office Supplies,Art,42.05,2,0.5,-5.05,6,0.6188775,1
+Second Class,Corporate,Central,Office Supplies,Envelopes,992.23,13,0.6,-178.6,3,0.61882526,1
+Second Class,Consumer,South,Technology,Machines,1610.77,2,0.0,193.29,4,0.61876494,1
+Second Class,Consumer,Central,Office Supplies,Envelopes,467.21,11,0.5,-56.07,3,0.6183098,1
+Standard Class,Consumer,East,Office Supplies,Envelopes,944.11,14,0.4,-56.65,3,0.6181809,1
+First Class,Corporate,South,Furniture,Tables,1490.95,5,0.1,-14.91,1,0.6170369,1
+Standard Class,Corporate,South,Office Supplies,Binders,672.07,11,0.3,0.0,7,0.61692774,1
+Standard Class,Corporate,West,Furniture,Chairs,1866.04,4,0.15,-74.64,6,0.6164698,1
+Standard Class,Corporate,South,Office Supplies,Envelopes,595.78,11,0.4,-35.75,3,0.61496156,1
+Same Day,Corporate,West,Furniture,Tables,6266.16,8,0.15,-250.65,0,0.6142375,1
+Standard Class,Corporate,Central,Office Supplies,Supplies,1125.64,14,0.4,-67.54,4,0.6131728,1
+Standard Class,Consumer,Central,Furniture,Tables,3830.51,14,0.0,191.53,7,0.61301935,1
+Standard Class,Corporate,Central,Technology,Phones,4742.37,3,0.2,0.0,7,0.61214507,1
+Standard Class,Consumer,West,Furniture,Chairs,3643.99,13,0.3,-473.72,3,0.6110758,1
+Standard Class,Home Office,East,Furniture,Bookcases,5894.87,12,0.1,-58.95,4,0.61106795,1
+First Class,Consumer,South,Technology,Accessories,2237.54,10,0.3,-134.25,1,0.6102389,1
+First Class,Consumer,Central,Office Supplies,Paper,1091.7,13,0.4,-65.5,2,0.61020094,1
+Same Day,Consumer,South,Furniture,Bookcases,2036.75,4,0.2,-142.57,0,0.6101364,1
+Second Class,Consumer,East,Office Supplies,Art,184.26,13,0.6,-33.17,3,0.6095875,1
+Standard Class,Home Office,East,Furniture,Chairs,610.15,9,0.3,-79.32,7,0.60924214,1
+Standard Class,Corporate,East,Office Supplies,Labels,230.64,13,0.4,-13.84,3,0.60922056,1
+Same Day,Consumer,South,Technology,Accessories,10056.45,9,0.7,-3016.94,0,0.6085922,1
+Standard Class,Corporate,Central,Furniture,Furnishings,5664.03,14,0.2,-396.48,5,0.6085123,1
+Standard Class,Consumer,East,Office Supplies,Binders,81.02,3,0.4,-4.86,6,0.60768545,1
+Standard Class,Consumer,South,Office Supplies,Binders,1247.77,12,0.3,0.0,4,0.6074937,1
+First Class,Consumer,West,Furniture,Tables,3315.69,9,0.0,165.78,2,0.60745645,1
+Standard Class,Corporate,West,Office Supplies,Supplies,217.73,8,0.6,-39.19,6,0.60693955,1
+Standard Class,Consumer,South,Office Supplies,Binders,1176.07,13,0.4,-70.56,4,0.6057369,1
+Same Day,Consumer,West,Furniture,Furnishings,1427.09,3,0.2,-99.9,0,0.60550624,1
+First Class,Corporate,South,Office Supplies,Supplies,85.06,12,0.4,-5.1,1,0.6053346,1
+Standard Class,Corporate,East,Office Supplies,Art,366.79,11,0.5,-44.01,4,0.60472155,1
+Standard Class,Consumer,West,Office Supplies,Paper,331.71,4,0.3,0.0,6,0.6046276,1
+Standard Class,Corporate,South,Office Supplies,Paper,493.3,13,0.3,0.0,7,0.60412663,1
+Standard Class,Corporate,Central,Furniture,Tables,5684.98,12,0.0,284.25,4,0.6040373,1
+Standard Class,Consumer,South,Furniture,Chairs,2579.3,13,0.1,-25.79,7,0.6033627,1
+Standard Class,Corporate,East,Office Supplies,Binders,530.14,10,0.3,0.0,3,0.60291976,1
+First Class,Consumer,East,Office Supplies,Binders,658.92,6,0.1,79.07,2,0.6028029,1
+Same Day,Consumer,East,Furniture,Furnishings,9416.33,12,0.15,-376.65,0,0.6021088,1
+Second Class,Corporate,South,Furniture,Chairs,5286.67,12,0.0,264.33,2,0.60192645,1
+Standard Class,Consumer,Central,Office Supplies,Storage,96.11,11,0.4,-5.77,3,0.60107905,1
+First Class,Corporate,South,Office Supplies,Labels,12.01,3,0.4,-0.72,1,0.6009224,1
+First Class,Home Office,West,Technology,Machines,15162.07,10,0.0,1819.45,2,0.60047585,1
+Standard Class,Consumer,East,Technology,Machines,10445.55,8,0.0,1253.47,3,0.60016274,1
+Second Class,Consumer,West,Furniture,Chairs,266.87,1,0.2,-18.68,3,0.5999314,1
+Second Class,Home Office,East,Office Supplies,Art,454.64,5,0.5,-54.56,2,0.59915096,1
+Standard Class,Consumer,West,Furniture,Chairs,1090.52,9,0.0,54.53,4,0.5989173,1
+Second Class,Home Office,Central,Office Supplies,Paper,199.93,2,0.4,-12.0,4,0.59852755,1
+Standard Class,Home Office,East,Furniture,Chairs,5419.25,11,0.0,270.96,5,0.5982565,1
+Second Class,Corporate,East,Technology,Copiers,3173.4,2,0.3,-190.4,3,0.59661436,1
+Standard Class,Consumer,East,Office Supplies,Supplies,1269.36,13,0.3,0.0,5,0.59639007,1
+Same Day,Consumer,West,Office Supplies,Binders,751.38,8,0.4,-45.08,0,0.5961859,1
+Second Class,Home Office,West,Office Supplies,Art,19.85,2,0.6,-3.57,4,0.59612435,1
+Standard Class,Corporate,West,Office Supplies,Paper,736.37,9,0.4,-44.18,3,0.5955752,1
+Standard Class,Home Office,Central,Office Supplies,Supplies,66.59,13,0.5,-7.99,6,0.59477407,1
+Standard Class,Corporate,East,Office Supplies,Supplies,619.89,10,0.4,-37.19,3,0.5932526,1
+Standard Class,Consumer,South,Office Supplies,Supplies,505.0,7,0.4,-30.3,7,0.5930191,1
+Standard Class,Consumer,Central,Furniture,Tables,2808.4,10,0.0,140.42,7,0.59282714,1
+First Class,Corporate,East,Office Supplies,Paper,526.52,14,0.2,31.59,2,0.5927429,1
+Standard Class,Home Office,East,Office Supplies,Paper,946.22,14,0.3,0.0,7,0.5925434,1
+Standard Class,Corporate,East,Office Supplies,Labels,297.88,3,0.4,-17.87,4,0.5915275,1
+Second Class,Corporate,West,Furniture,Chairs,1236.9,4,0.15,-49.48,3,0.5914836,1
+Second Class,Corporate,East,Office Supplies,Paper,277.94,10,0.4,-16.68,3,0.59147364,1
+Standard Class,Consumer,East,Office Supplies,Fasteners,290.96,13,0.2,17.46,3,0.5902417,1
+Second Class,Corporate,Central,Furniture,Bookcases,6423.58,9,0.2,-449.65,4,0.5901585,1
+Standard Class,Consumer,West,Office Supplies,Envelopes,696.8,13,0.4,-41.81,5,0.59010893,1
+Standard Class,Consumer,Central,Furniture,Bookcases,1710.04,9,0.0,85.5,7,0.58932894,1
+First Class,Corporate,South,Furniture,Chairs,10022.97,12,0.1,-100.23,1,0.5885593,1
+Standard Class,Consumer,South,Office Supplies,Storage,258.51,5,0.6,-46.53,5,0.58850557,1
+Standard Class,Home Office,East,Furniture,Tables,3977.5,8,0.15,-159.1,4,0.5882465,1
+Standard Class,Consumer,West,Office Supplies,Labels,478.04,12,0.3,0.0,3,0.58789086,1
+First Class,Consumer,Central,Technology,Phones,3478.86,5,0.4,-417.46,1,0.58785284,1
+Second Class,Corporate,West,Technology,Accessories,3087.67,7,0.3,-185.26,4,0.5867288,1
+Standard Class,Consumer,East,Technology,Accessories,11039.76,13,0.0,1324.77,5,0.58633476,1
+First Class,Corporate,Central,Furniture,Furnishings,2855.3,6,0.6,-885.14,2,0.5863066,1
+Second Class,Consumer,Central,Office Supplies,Paper,116.82,10,0.5,-14.02,4,0.58578926,1
+Standard Class,Corporate,South,Office Supplies,Fasteners,1072.25,10,0.3,0.0,5,0.58527005,1
+Second Class,Consumer,South,Furniture,Tables,4720.88,6,0.3,-613.71,2,0.58419096,1
+Standard Class,Consumer,Central,Furniture,Chairs,5215.36,14,0.15,-208.61,6,0.58222896,1
+Standard Class,Corporate,East,Furniture,Furnishings,722.52,1,0.2,-50.58,4,0.5821057,1
+Standard Class,Consumer,West,Office Supplies,Storage,428.21,5,0.4,-25.69,6,0.5811881,1
+Same Day,Consumer,Central,Office Supplies,Paper,212.33,4,0.5,-25.48,0,0.5807672,1
+Standard Class,Corporate,West,Furniture,Furnishings,788.64,4,0.2,-55.2,4,0.58069474,1
+Same Day,Consumer,South,Office Supplies,Envelopes,91.1,10,0.6,-16.4,0,0.58025724,1
+Standard Class,Home Office,Central,Technology,Copiers,923.55,2,0.3,-55.41,4,0.57938737,1
+First Class,Consumer,Central,Furniture,Tables,4536.36,9,0.5,-1134.09,1,0.57864416,1
+Second Class,Corporate,East,Office Supplies,Envelopes,821.2,12,0.3,0.0,3,0.5771296,1
+First Class,Corporate,Central,Office Supplies,Envelopes,119.74,3,0.4,-7.18,2,0.57709,1
+Second Class,Corporate,West,Office Supplies,Supplies,255.12,10,0.6,-45.92,2,0.5770446,1
+Standard Class,Corporate,Central,Technology,Copiers,2888.66,10,0.2,0.0,7,0.57629436,1
+Standard Class,Consumer,South,Furniture,Tables,8841.86,13,0.0,442.09,4,0.5762463,1
+Standard Class,Corporate,East,Furniture,Chairs,1091.73,13,0.2,-76.42,5,0.57581836,1
+Standard Class,Consumer,Central,Furniture,Tables,399.89,1,0.7,-147.96,4,0.5748997,1
+Second Class,Corporate,East,Furniture,Chairs,3320.8,8,0.6,-1029.45,2,0.5746054,1
+Standard Class,Consumer,East,Technology,Accessories,2868.9,14,0.2,0.0,6,0.5744679,1
+First Class,Corporate,West,Technology,Phones,4362.4,5,0.0,523.49,1,0.5743471,1
+Standard Class,Consumer,South,Furniture,Bookcases,10610.47,14,0.2,-742.73,3,0.5738665,1
+First Class,Consumer,West,Furniture,Furnishings,308.34,2,0.15,-12.33,2,0.5730606,1
+Standard Class,Home Office,West,Technology,Accessories,5141.29,8,0.5,-925.43,3,0.57289445,1
+Standard Class,Corporate,East,Office Supplies,Fasteners,603.17,6,0.3,0.0,3,0.5720861,1
+Standard Class,Consumer,South,Technology,Machines,1960.19,6,0.6,-470.45,7,0.57207,1
+Standard Class,Home Office,East,Furniture,Bookcases,5641.28,10,0.1,-56.41,3,0.57190394,1
+Standard Class,Corporate,West,Technology,Phones,9112.11,6,0.2,0.0,7,0.57185215,1
+Standard Class,Corporate,Central,Technology,Phones,9067.74,6,0.3,-544.06,6,0.57078826,1
+First Class,Consumer,Central,Furniture,Furnishings,1374.84,4,0.1,-13.75,1,0.5706404,1
+Standard Class,Consumer,South,Furniture,Tables,5324.69,13,0.0,266.23,3,0.57030094,1
+Second Class,Home Office,West,Furniture,Bookcases,4378.38,14,0.2,-306.49,4,0.5697579,1
+Standard Class,Consumer,West,Office Supplies,Art,334.81,5,0.6,-60.27,3,0.56975085,1
+Standard Class,Home Office,East,Office Supplies,Binders,343.82,9,0.3,0.0,3,0.5693771,1
+Standard Class,Corporate,South,Technology,Phones,341.32,1,0.15,10.24,4,0.5685626,1
+Same Day,Consumer,Central,Furniture,Tables,9275.63,14,0.2,-649.29,0,0.56800795,1
+Standard Class,Consumer,Central,Technology,Copiers,2283.73,3,0.8,-822.14,6,0.5674686,1
+Second Class,Home Office,West,Technology,Machines,7767.35,11,0.3,-466.04,2,0.56727725,1
+Same Day,Home Office,West,Office Supplies,Storage,478.61,11,0.15,43.07,0,0.5662123,1
+Second Class,Home Office,South,Technology,Phones,12534.35,9,0.4,-1504.12,2,0.56620735,1
+Same Day,Corporate,South,Technology,Phones,4520.39,3,0.0,542.45,0,0.5655921,1
+Standard Class,Corporate,South,Technology,Machines,6224.63,9,0.4,-746.96,4,0.56550956,1
+Standard Class,Consumer,Central,Office Supplies,Art,541.67,14,0.7,-130.0,3,0.5648588,1
+First Class,Corporate,West,Office Supplies,Labels,434.18,13,0.7,-104.2,2,0.5635726,1
+Standard Class,Consumer,East,Furniture,Chairs,3530.0,8,0.0,176.5,6,0.56353587,1
+Standard Class,Consumer,West,Technology,Machines,12239.41,9,0.2,0.0,7,0.562987,1
+Second Class,Corporate,Central,Furniture,Chairs,1153.88,4,0.1,-11.54,4,0.5629466,1
+Standard Class,Consumer,East,Furniture,Bookcases,3702.91,9,0.0,185.15,4,0.5624276,1
+Standard Class,Consumer,West,Technology,Machines,2052.74,2,0.3,-123.16,3,0.56225646,1
+First Class,Consumer,West,Office Supplies,Fasteners,88.65,6,0.5,-10.64,2,0.5615658,1
+Standard Class,Corporate,West,Technology,Phones,1559.95,2,0.0,187.19,5,0.56151354,1
+Standard Class,Consumer,West,Furniture,Furnishings,4998.16,8,0.1,-49.98,4,0.5614205,1
+Second Class,Consumer,East,Office Supplies,Supplies,269.72,14,0.4,-16.18,4,0.5611451,1
+Standard Class,Home Office,East,Office Supplies,Supplies,285.61,5,0.4,-17.14,4,0.56008863,1
+Standard Class,Consumer,Central,Office Supplies,Art,300.11,3,0.15,27.01,5,0.5597528,1
+Same Day,Consumer,West,Technology,Phones,2145.09,2,0.15,64.35,0,0.559275,1
+Standard Class,Corporate,Central,Office Supplies,Supplies,740.46,12,0.4,-44.43,6,0.55765224,1
+Standard Class,Consumer,South,Office Supplies,Binders,998.6,13,0.6,-179.75,5,0.55753356,1
+First Class,Consumer,East,Office Supplies,Art,112.61,2,0.5,-13.51,1,0.55734855,1
+Standard Class,Home Office,South,Furniture,Bookcases,4846.86,10,0.1,-48.47,7,0.557108,1
+Second Class,Consumer,East,Furniture,Bookcases,1073.69,9,0.0,53.68,3,0.5562129,1
+Second Class,Consumer,West,Office Supplies,Labels,226.62,12,0.4,-13.6,2,0.5555877,1
+Standard Class,Consumer,East,Technology,Copiers,5262.17,9,0.5,-947.19,4,0.5555454,1
+Standard Class,Consumer,East,Office Supplies,Binders,464.65,6,0.2,27.88,4,0.554816,1
+Standard Class,Home Office,Central,Furniture,Bookcases,7134.63,10,0.3,-927.5,7,0.55415493,1
+First Class,Consumer,East,Furniture,Chairs,1385.27,3,0.8,-595.67,2,0.55363005,1
+First Class,Consumer,West,Office Supplies,Paper,670.75,10,0.4,-40.24,1,0.5534943,1
+Standard Class,Corporate,Central,Furniture,Tables,11071.25,13,0.0,553.56,4,0.5532971,1
+Standard Class,Consumer,Central,Furniture,Bookcases,11188.99,14,0.2,-783.23,7,0.5530517,1
+Second Class,Corporate,East,Office Supplies,Paper,482.04,11,0.3,0.0,3,0.55280304,1
+Standard Class,Consumer,Central,Furniture,Bookcases,4745.67,11,0.0,237.28,6,0.55256927,1
+Standard Class,Consumer,West,Technology,Machines,9793.98,11,0.1,587.64,3,0.55242777,1
+First Class,Consumer,Central,Office Supplies,Art,310.84,14,0.3,0.0,2,0.551032,1
+First Class,Corporate,East,Furniture,Chairs,3841.8,8,0.2,-268.93,2,0.5507804,1
+Second Class,Consumer,Central,Furniture,Chairs,3116.06,9,0.3,-405.09,4,0.550675,1
+Standard Class,Corporate,West,Office Supplies,Art,189.05,6,0.6,-34.03,7,0.5503004,1
+Standard Class,Consumer,West,Technology,Accessories,1173.97,1,0.0,140.88,4,0.54981285,1
+Standard Class,Corporate,South,Furniture,Tables,2441.58,3,0.2,-170.91,3,0.5495307,1
+Standard Class,Corporate,Central,Furniture,Tables,7317.55,13,0.0,365.88,3,0.5494795,1
+Standard Class,Corporate,South,Technology,Machines,1644.96,4,0.2,0.0,5,0.5489177,1
+Same Day,Corporate,East,Office Supplies,Supplies,79.26,12,0.0,14.27,0,0.5488926,1
+Standard Class,Home Office,East,Office Supplies,Paper,650.35,10,0.1,78.04,6,0.5488417,1
+Standard Class,Corporate,South,Furniture,Chairs,1362.08,8,0.0,68.1,4,0.5487881,1
+Second Class,Home Office,Central,Office Supplies,Supplies,783.9,8,0.5,-94.07,4,0.54830796,1
+Standard Class,Consumer,South,Office Supplies,Art,305.12,9,0.2,18.31,4,0.548182,1
+Second Class,Home Office,South,Furniture,Bookcases,427.82,1,0.15,-17.11,4,0.5477516,1
+First Class,Consumer,Central,Furniture,Furnishings,2005.14,4,0.2,-140.36,1,0.5472552,1
+Standard Class,Consumer,Central,Office Supplies,Art,777.91,13,0.4,-46.67,3,0.54717416,1
+First Class,Consumer,East,Office Supplies,Storage,14.46,1,0.3,0.0,1,0.5458225,1
+Standard Class,Home Office,Central,Furniture,Chairs,649.38,4,0.1,-6.49,3,0.5451069,1
+Standard Class,Home Office,Central,Furniture,Tables,4900.35,7,0.4,-931.07,6,0.545006,1
+Second Class,Consumer,South,Office Supplies,Paper,141.06,3,0.5,-16.93,4,0.5450041,1
+Standard Class,Consumer,South,Furniture,Bookcases,9310.32,14,0.1,-93.1,6,0.54479307,1
+Second Class,Consumer,South,Furniture,Chairs,9944.6,12,0.0,497.23,2,0.54475033,1
+Standard Class,Corporate,South,Technology,Accessories,1417.7,2,0.4,-170.12,7,0.5442429,1
+Standard Class,Consumer,Central,Furniture,Tables,613.02,5,0.7,-226.82,5,0.5437572,1
+Standard Class,Home Office,South,Office Supplies,Supplies,1185.46,14,0.2,71.13,3,0.5435261,1
+Second Class,Consumer,Central,Furniture,Chairs,8586.15,13,0.0,429.31,3,0.54334754,1
+Standard Class,Home Office,East,Office Supplies,Envelopes,173.42,2,0.6,-31.22,7,0.5433126,1
+Standard Class,Consumer,East,Office Supplies,Paper,636.22,11,0.3,0.0,3,0.54309034,1
+First Class,Consumer,Central,Technology,Accessories,4943.72,11,0.3,-296.62,2,0.54300696,1
+First Class,Consumer,East,Furniture,Bookcases,10388.23,12,0.0,519.41,2,0.54285604,1
+Standard Class,Home Office,West,Office Supplies,Binders,271.24,10,0.4,-16.27,4,0.54284245,1
+Second Class,Consumer,Central,Office Supplies,Art,230.28,2,0.1,27.63,3,0.5427783,1
+Standard Class,Home Office,East,Office Supplies,Supplies,171.13,3,0.5,-20.54,7,0.5417521,1
+Standard Class,Home Office,East,Office Supplies,Binders,1363.19,14,0.5,-163.58,4,0.54134935,1
+Standard Class,Corporate,South,Technology,Accessories,14254.74,13,0.2,0.0,3,0.5404198,1
+Standard Class,Corporate,West,Furniture,Tables,1774.75,11,0.0,88.74,4,0.5402661,1
+Standard Class,Consumer,West,Technology,Accessories,10028.78,8,0.1,601.73,7,0.5397977,1
+Standard Class,Home Office,South,Furniture,Tables,7801.41,11,0.0,390.07,7,0.5397853,1
+Standard Class,Corporate,West,Technology,Phones,1662.89,4,0.2,0.0,3,0.5397571,1
+Second Class,Home Office,West,Technology,Copiers,5746.1,7,0.5,-1034.3,4,0.5394726,1
+Second Class,Consumer,South,Office Supplies,Storage,663.61,7,0.4,-39.82,2,0.5390191,1
+Standard Class,Corporate,East,Technology,Machines,19075.65,13,0.1,1144.54,7,0.53893363,1
+First Class,Consumer,West,Furniture,Bookcases,6519.54,8,0.0,325.98,2,0.5388928,1
+First Class,Corporate,South,Office Supplies,Envelopes,11.85,1,0.5,-1.42,2,0.5384407,1
+Standard Class,Consumer,South,Technology,Accessories,3157.05,2,0.2,0.0,7,0.53839743,1
+Same Day,Corporate,West,Office Supplies,Binders,663.04,7,0.4,-39.78,0,0.537667,1
+Standard Class,Home Office,East,Furniture,Bookcases,5089.38,9,0.0,254.47,5,0.53736603,1
+Standard Class,Home Office,Central,Office Supplies,Art,572.31,6,0.3,0.0,3,0.537165,1
+Standard Class,Consumer,Central,Office Supplies,Fasteners,721.88,12,0.8,-216.56,3,0.5365685,1
+Standard Class,Consumer,South,Office Supplies,Art,400.49,8,0.3,0.0,7,0.5363914,1
+Standard Class,Home Office,Central,Technology,Phones,2152.07,9,0.3,-129.12,4,0.53619075,1
+Standard Class,Home Office,South,Furniture,Furnishings,3926.65,8,0.4,-746.06,6,0.5360664,1
+Standard Class,Consumer,West,Technology,Phones,3791.31,5,0.0,454.96,3,0.5358779,1
+Standard Class,Consumer,West,Furniture,Tables,1031.0,3,0.6,-319.61,3,0.53552324,1
+Standard Class,Corporate,East,Technology,Copiers,17453.69,11,0.0,2094.44,3,0.53433007,1
+Standard Class,Home Office,Central,Technology,Copiers,12435.4,11,0.3,-746.12,4,0.53412074,1
+Standard Class,Corporate,East,Technology,Accessories,4025.37,3,0.5,-724.57,7,0.5334928,1
+Second Class,Consumer,West,Office Supplies,Paper,746.6,9,0.8,-223.98,4,0.53317726,1
+Standard Class,Corporate,South,Office Supplies,Supplies,13.96,3,0.6,-2.51,7,0.5331592,1
+Second Class,Consumer,East,Office Supplies,Binders,214.42,13,0.3,0.0,2,0.53301775,1
+Same Day,Consumer,West,Office Supplies,Fasteners,592.45,7,0.3,0.0,0,0.53263164,1
+Standard Class,Consumer,East,Technology,Accessories,4866.6,9,0.4,-583.99,3,0.531424,1
+Standard Class,Corporate,South,Technology,Phones,2037.18,3,0.2,0.0,6,0.5305454,1
+Standard Class,Corporate,East,Technology,Accessories,10861.15,7,0.1,651.67,7,0.529984,1
+Second Class,Corporate,South,Furniture,Chairs,3557.85,8,0.3,-462.52,2,0.52998,1
+First Class,Home Office,East,Office Supplies,Envelopes,341.82,5,0.6,-61.53,2,0.5298033,1
+Second Class,Consumer,East,Office Supplies,Storage,70.57,8,0.4,-4.23,3,0.52980316,1
+Standard Class,Consumer,Central,Furniture,Chairs,994.61,6,0.0,49.73,6,0.5292241,1
+Standard Class,Home Office,Central,Technology,Machines,972.13,8,0.7,-291.64,4,0.5291502,1
+Second Class,Consumer,East,Office Supplies,Labels,500.29,12,0.3,0.0,3,0.52882785,1
+Same Day,Home Office,West,Office Supplies,Paper,590.09,10,0.2,35.41,0,0.52837324,1
+Standard Class,Consumer,East,Furniture,Bookcases,7346.06,10,0.0,367.3,7,0.52815545,1
+First Class,Consumer,East,Office Supplies,Storage,384.41,8,0.15,34.6,2,0.52743953,1
+Second Class,Consumer,South,Technology,Phones,3071.34,3,0.4,-368.56,4,0.5259893,1
+Standard Class,Consumer,South,Technology,Accessories,501.37,4,0.1,30.08,7,0.52532,1
+Standard Class,Consumer,West,Office Supplies,Binders,258.19,12,0.2,15.49,4,0.52418363,1
+Same Day,Corporate,West,Office Supplies,Storage,427.4,6,0.2,25.64,0,0.52393275,1
+Standard Class,Home Office,South,Office Supplies,Labels,255.08,5,0.4,-15.3,5,0.5237671,1
+Standard Class,Consumer,Central,Office Supplies,Fasteners,78.31,14,0.0,14.1,5,0.5230991,1
+Standard Class,Consumer,East,Office Supplies,Supplies,1065.91,14,0.2,63.95,7,0.5226458,1
+Second Class,Consumer,West,Office Supplies,Art,486.74,12,0.3,0.0,3,0.5221746,1
+First Class,Corporate,West,Furniture,Chairs,2799.92,6,0.1,-28.0,1,0.52196634,1
+Standard Class,Corporate,West,Office Supplies,Fasteners,79.99,11,0.1,9.6,7,0.521545,1
+First Class,Corporate,East,Technology,Machines,5560.58,9,0.3,-333.63,1,0.52153885,1
+First Class,Consumer,West,Office Supplies,Storage,341.25,5,0.3,0.0,2,0.5215182,1
+Standard Class,Consumer,West,Technology,Copiers,8547.37,12,0.0,1025.68,4,0.5209247,1
+Standard Class,Consumer,Central,Technology,Copiers,3444.1,4,0.6,-826.58,5,0.5203661,1
+Standard Class,Corporate,East,Furniture,Bookcases,343.49,5,0.0,17.17,5,0.52013063,1
+Standard Class,Corporate,West,Office Supplies,Art,696.48,12,0.0,125.37,5,0.5199459,1
+Second Class,Corporate,South,Office Supplies,Envelopes,174.96,14,0.6,-31.49,4,0.5194825,1
+Standard Class,Home Office,Central,Furniture,Tables,379.67,2,0.0,18.98,3,0.5192947,1
+Standard Class,Consumer,Central,Technology,Accessories,3428.93,8,0.2,0.0,7,0.5184453,1
+Standard Class,Consumer,West,Office Supplies,Paper,69.04,9,0.4,-4.14,5,0.5168528,1
+Standard Class,Home Office,Central,Furniture,Chairs,3090.66,4,0.1,-30.91,5,0.51640797,1
+Standard Class,Consumer,West,Technology,Accessories,9065.01,8,0.0,1087.8,7,0.51618344,1
+First Class,Home Office,Central,Furniture,Tables,1008.08,12,0.0,50.4,2,0.5161206,1
+Second Class,Consumer,East,Office Supplies,Envelopes,664.46,11,0.3,0.0,2,0.5160218,1
+Standard Class,Corporate,Central,Furniture,Chairs,7300.05,10,0.15,-292.0,3,0.51595384,1
+Standard Class,Corporate,West,Technology,Accessories,4005.79,11,0.2,0.0,7,0.5157151,1
+Standard Class,Consumer,East,Office Supplies,Envelopes,53.3,3,0.4,-3.2,6,0.5151984,1
+Standard Class,Consumer,Central,Technology,Copiers,23635.51,14,0.2,0.0,7,0.51470315,1
+Standard Class,Corporate,East,Office Supplies,Labels,482.69,12,0.0,86.88,6,0.5144651,1
+Standard Class,Consumer,Central,Office Supplies,Binders,200.99,4,0.2,12.06,5,0.5140187,1
+Standard Class,Consumer,East,Office Supplies,Supplies,300.17,6,0.2,18.01,5,0.5133871,1
+Standard Class,Consumer,East,Office Supplies,Storage,337.68,6,0.3,0.0,3,0.51278895,1
+First Class,Consumer,East,Technology,Copiers,421.11,4,0.1,25.27,1,0.5122715,1
+Standard Class,Corporate,South,Office Supplies,Envelopes,179.03,5,0.3,0.0,7,0.51212066,1
+Standard Class,Consumer,South,Office Supplies,Supplies,343.44,4,0.3,0.0,5,0.5120754,1
+Second Class,Corporate,West,Technology,Phones,10363.25,12,0.3,-621.79,2,0.5118567,1
+Standard Class,Consumer,East,Office Supplies,Art,1197.38,12,0.3,0.0,7,0.5110628,1
+Standard Class,Home Office,East,Office Supplies,Supplies,588.93,7,0.4,-35.34,5,0.5110119,1
+Standard Class,Corporate,South,Office Supplies,Paper,221.14,4,0.2,13.27,5,0.5109895,1
+Standard Class,Home Office,South,Technology,Copiers,2215.95,11,0.15,66.48,6,0.5109363,1
+Standard Class,Home Office,South,Office Supplies,Binders,522.87,5,0.3,0.0,7,0.51080436,1
+Standard Class,Consumer,East,Office Supplies,Envelopes,85.13,6,0.5,-10.22,3,0.5102557,1
+Standard Class,Consumer,South,Furniture,Bookcases,1397.5,2,0.0,69.88,7,0.50924987,1
+Second Class,Corporate,South,Furniture,Chairs,3368.14,5,0.1,-33.68,2,0.50877166,1
+First Class,Consumer,Central,Office Supplies,Labels,1053.21,12,0.4,-63.19,1,0.5082947,1
+Standard Class,Corporate,Central,Furniture,Bookcases,8011.74,10,0.1,-80.12,7,0.50775695,1
+Standard Class,Corporate,Central,Office Supplies,Fasteners,626.48,7,0.3,0.0,7,0.50734913,1
+Standard Class,Consumer,South,Office Supplies,Binders,813.24,10,0.0,146.38,6,0.5072726,1
+Standard Class,Consumer,Central,Furniture,Bookcases,8453.16,14,0.0,422.66,5,0.50692177,1
+Standard Class,Consumer,East,Office Supplies,Art,73.99,8,0.4,-4.44,3,0.50523776,1
+Standard Class,Corporate,East,Office Supplies,Storage,284.7,10,0.3,0.0,7,0.50508046,1
+Standard Class,Home Office,West,Furniture,Furnishings,7918.81,11,0.1,-79.19,6,0.5045869,1
+Standard Class,Corporate,West,Furniture,Bookcases,6054.48,13,0.1,-60.54,4,0.5041274,1
+Standard Class,Corporate,South,Office Supplies,Labels,186.8,13,0.3,0.0,7,0.50379956,1
+Second Class,Consumer,East,Office Supplies,Fasteners,382.18,4,0.3,0.0,4,0.50373024,1
+First Class,Corporate,East,Technology,Copiers,8831.4,12,0.1,529.88,2,0.5031515,1
+Standard Class,Home Office,West,Office Supplies,Labels,120.04,6,0.3,0.0,5,0.5030791,1
+Standard Class,Consumer,West,Office Supplies,Labels,1034.12,10,0.2,62.05,7,0.5021008,1
+Second Class,Consumer,West,Office Supplies,Supplies,149.87,8,0.5,-17.98,4,0.50204057,1
+Standard Class,Consumer,East,Office Supplies,Paper,336.01,9,0.1,40.32,4,0.5020114,1
+First Class,Consumer,East,Office Supplies,Art,121.32,4,0.1,14.56,1,0.5012768,1
+Standard Class,Consumer,East,Furniture,Chairs,3473.49,13,0.0,173.67,5,0.5011338,1
+Second Class,Home Office,West,Office Supplies,Binders,172.56,6,0.4,-10.35,3,0.5004878,1

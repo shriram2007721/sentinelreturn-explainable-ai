@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Return Risk Control Room</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  :root{
+    --bg: #0b1220;
+    --panel: #121a2b;
+    --panel-border: #223050;
+    --text: #e7ecf5;
+    --muted: #8ba0c4;
+    --amber: #ffb454;
+    --red: #ff5d5d;
+    --green: #4fd1a5;
+    --accent: #5b8cff;
+    --mono: 'Consolas', 'SF Mono', 'Roboto Mono', monospace;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    padding: 28px 32px 60px;
+  }
+  header{
+    display:flex; justify-content:space-between; align-items:flex-end;
+    border-bottom:1px solid var(--panel-border); padding-bottom:18px; margin-bottom:24px;
+    flex-wrap:wrap; gap:16px;
+  }
+  .title-block .eyebrow{
+    font-family:var(--mono); font-size:11px; letter-spacing:3px; color:var(--amber);
+    text-transform:uppercase; margin-bottom:6px;
+  }
+  h1{ margin:0; font-size:28px; font-weight:700; letter-spacing:-0.5px;}
+  .subtitle{ color:var(--muted); font-size:13.5px; margin-top:6px; max-width:520px;}
+  .filters{ display:flex; gap:8px; flex-wrap:wrap; }
+  .filter-btn{
+    font-family: inherit; font-size:12.5px; padding:7px 14px; border-radius:20px;
+    border:1px solid var(--panel-border); background:var(--panel); color:var(--muted);
+    cursor:pointer; transition:.15s;
+  }
+  .filter-btn:hover{ border-color:var(--accent); color:var(--text);}
+  .filter-btn.active{ background:var(--accent); color:#fff; border-color:var(--accent);}
+
+  .kpi-row{ display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-bottom:22px;}
+  .kpi{
+    background:var(--panel); border:1px solid var(--panel-border); border-radius:12px;
+    padding:16px 18px; position:relative; overflow:hidden;
+  }
+  .kpi .label{ font-family:var(--mono); font-size:10.5px; letter-spacing:1.5px; color:var(--muted); text-transform:uppercase;}
+  .kpi .value{ font-size:26px; font-weight:700; margin-top:6px;}
+  .kpi .value.risk{ color:var(--red);}
+  .kpi .value.ok{ color:var(--green);}
+  .kpi .value.warn{ color:var(--amber);}
+  .kpi .sub{ font-size:11.5px; color:var(--muted); margin-top:4px;}
+
+  .grid{ display:grid; grid-template-columns: 1.15fr 1fr; gap:16px; margin-bottom:16px;}
+  .panel{
+    background:var(--panel); border:1px solid var(--panel-border); border-radius:12px; padding:18px 20px;
+  }
+  .panel h2{ font-size:14px; margin:0 0 4px; font-weight:600;}
+  .panel .hint{ font-size:11.5px; color:var(--muted); margin-bottom:14px;}
+  .panel canvas{ max-height:260px;}
+  .full{ grid-column: 1 / -1;}
+
+  table{ width:100%; border-collapse:collapse; font-size:12.5px;}
+  th{ text-align:left; font-family:var(--mono); font-size:10.5px; letter-spacing:1px; color:var(--muted);
+      text-transform:uppercase; padding:8px 10px; border-bottom:1px solid var(--panel-border);}
+  td{ padding:8px 10px; border-bottom:1px solid #1a2438; }
+  tr:hover td{ background:#152036;}
+  .risk-bar{ height:6px; border-radius:4px; background:#1a2438; overflow:hidden; margin-top:4px;}
+  .risk-bar-fill{ height:100%; border-radius:4px;}
+
+  footer{ margin-top:20px; color:var(--muted); font-size:11.5px; text-align:center;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="title-block">
+    <div class="eyebrow">Return Risk Control Room</div>
+    <h1>E-commerce Return Rate Dashboard</h1>
+    <div class="subtitle">Live view of return behavior across category, region, ship mode, and discount — built to flag revenue leakage before it ships.</div>
+  </div>
+  <div class="filters" id="regionFilters"></div>
+</header>
+
+<div class="kpi-row" id="kpiRow"></div>
+
+<div class="grid">
+  <div class="panel">
+    <h2>Return Rate by Category</h2>
+    <div class="hint">Furniture leads return rate — driven by Bookcases &amp; Tables</div>
+    <canvas id="categoryChart"></canvas>
+  </div>
+  <div class="panel">
+    <h2>Return Rate by Discount Band</h2>
+    <div class="hint">Return risk climbs sharply above 20% discount</div>
+    <canvas id="discountChart"></canvas>
+  </div>
+</div>
+
+<div class="grid">
+  <div class="panel">
+    <h2>Return Rate by Region × Segment</h2>
+    <div class="hint">Click a region chip above to filter this table</div>
+    <table id="regionTable"><thead><tr><th>Region</th><th>Segment</th><th>Orders</th><th>Return Rate</th></tr></thead><tbody></tbody></table>
+  </div>
+  <div class="panel">
+    <h2>Return Rate by Ship Mode</h2>
+    <div class="hint">Standard Class carries the highest return share</div>
+    <canvas id="shipChart"></canvas>
+  </div>
+</div>
+
+<div class="panel full">
+  <h2>Top 10 Sub-Categories by Revenue Lost to Returns</h2>
+  <div class="hint">Where returns hurt the P&amp;L most — prioritize these for return-prevention action</div>
+  <table id="revenueTable">
+    <thead><tr><th>Category</th><th>Sub-Category</th><th>Region</th><th>Returned Orders</th><th>Revenue Lost</th></tr></thead>
+    <tbody></tbody>
+  </table>
+</div>
+
+<footer>SentinelReturn · Explainable Return-Risk Analytics · DataX Labs Internship Project</footer>
+
+<script>
+const DATA = {"return_rate_by_category": [{"Category": "Furniture", "total_orders": 2196, "returned_orders": 655, "return_rate_pct": 29.83}, {"Category": "Technology", "total_orders": 1804, "returned_orders": 397, "return_rate_pct": 22.01}, {"Category": "Office Supplies", "total_orders": 5994, "returned_orders": 940, "return_rate_pct": 15.68}], "return_rate_by_subcategory": [{"Category": "Furniture", "Sub-Category": "Bookcases", "total_orders": 551, "return_rate_pct": 34.66, "revenue_lost_to_returns": 706353.2}, {"Category": "Furniture", "Sub-Category": "Tables", "total_orders": 538, "return_rate_pct": 33.83, "revenue_lost_to_returns": 550054.39}, {"Category": "Furniture", "Sub-Category": "Chairs", "total_orders": 554, "return_rate_pct": 26.53, "revenue_lost_to_returns": 545008.05}, {"Category": "Furniture", "Sub-Category": "Furnishings", "total_orders": 553, "return_rate_pct": 24.41, "revenue_lost_to_returns": 443116.55}, {"Category": "Technology", "Sub-Category": "Accessories", "total_orders": 428, "return_rate_pct": 23.13, "revenue_lost_to_returns": 642488.19}, {"Category": "Technology", "Sub-Category": "Phones", "total_orders": 429, "return_rate_pct": 22.38, "revenue_lost_to_returns": 519704.07}, {"Category": "Technology", "Sub-Category": "Machines", "total_orders": 481, "return_rate_pct": 21.62, "revenue_lost_to_returns": 812520.94}, {"Category": "Technology", "Sub-Category": "Copiers", "total_orders": 466, "return_rate_pct": 21.03, "revenue_lost_to_returns": 686005.26}, {"Category": "Office Supplies", "Sub-Category": "Paper", "total_orders": 746, "return_rate_pct": 17.69, "revenue_lost_to_returns": 62453.88}, {"Category": "Office Supplies", "Sub-Category": "Supplies", "total_orders": 694, "return_rate_pct": 16.86, "revenue_lost_to_returns": 46647.32}, {"Category": "Office Supplies", "Sub-Category": "Binders", "total_orders": 791, "return_rate_pct": 16.56, "revenue_lost_to_returns": 58027.52}, {"Category": "Office Supplies", "Sub-Category": "Art", "total_orders": 776, "return_rate_pct": 15.85, "revenue_lost_to_returns": 49675.55}, {"Category": "Office Supplies", "Sub-Category": "Fasteners", "total_orders": 748, "return_rate_pct": 15.78, "revenue_lost_to_returns": 52784.72}, {"Category": "Office Supplies", "Sub-Category": "Envelopes", "total_orders": 756, "return_rate_pct": 14.81, "revenue_lost_to_returns": 51239.62}, {"Category": "Office Supplies", "Sub-Category": "Storage", "total_orders": 747, "return_rate_pct": 14.73, "revenue_lost_to_returns": 48922.46}, {"Category": "Office Supplies", "Sub-Category": "Labels", "total_orders": 736, "return_rate_pct": 13.18, "revenue_lost_to_returns": 37469.93}], "return_rate_by_region_segment": [{"Region": "West", "Segment": "Consumer", "total_orders": 1382, "return_rate_pct": 21.64}, {"Region": "East", "Segment": "Consumer", "total_orders": 1421, "return_rate_pct": 20.9}, {"Region": "West", "Segment": "Corporate", "total_orders": 809, "return_rate_pct": 20.64}, {"Region": "East", "Segment": "Corporate", "total_orders": 844, "return_rate_pct": 20.38}, {"Region": "South", "Segment": "Consumer", "total_orders": 1033, "return_rate_pct": 20.23}, {"Region": "South", "Segment": "Corporate", "total_orders": 619, "return_rate_pct": 20.19}, {"Region": "Central", "Segment": "Consumer", "total_orders": 1261, "return_rate_pct": 20.06}, {"Region": "West", "Segment": "Home Office", "total_orders": 528, "return_rate_pct": 19.89}, {"Region": "East", "Segment": "Home Office", "total_orders": 520, "return_rate_pct": 19.23}, {"Region": "South", "Segment": "Home Office", "total_orders": 360, "return_rate_pct": 18.33}, {"Region": "Central", "Segment": "Corporate", "total_orders": 761, "return_rate_pct": 17.08}, {"Region": "Central", "Segment": "Home Office", "total_orders": 456, "return_rate_pct": 15.13}], "return_rate_by_ship_mode": [{"Ship Mode": "Standard Class", "total_orders": 5951, "return_rate_pct": 20.74}, {"Ship Mode": "Same Day", "total_orders": 587, "return_rate_pct": 19.42}, {"Ship Mode": "First Class", "total_orders": 1587, "return_rate_pct": 19.22}, {"Ship Mode": "Second Class", "total_orders": 1869, "return_rate_pct": 18.14}], "top_10_products_by_revenue_lost": [{"Category": "Technology", "Sub-Category": "Machines", "Region": "East", "returned_orders": 31, "revenue_lost": 283678.09}, {"Category": "Technology", "Sub-Category": "Machines", "Region": "West", "returned_orders": 33, "revenue_lost": 257047.91}, {"Category": "Technology", "Sub-Category": "Copiers", "Region": "West", "returned_orders": 30, "revenue_lost": 248544.94}, {"Category": "Furniture", "Sub-Category": "Bookcases", "Region": "East", "returned_orders": 60, "revenue_lost": 216504.18}, {"Category": "Technology", "Sub-Category": "Accessories", "Region": "East", "returned_orders": 29, "revenue_lost": 202473.01}, {"Category": "Furniture", "Sub-Category": "Bookcases", "Region": "West", "returned_orders": 55, "revenue_lost": 177540.67}, {"Category": "Technology", "Sub-Category": "Accessories", "Region": "West", "returned_orders": 31, "revenue_lost": 175277.51}, {"Category": "Technology", "Sub-Category": "Phones", "Region": "West", "returned_orders": 33, "revenue_lost": 174883.96}, {"Category": "Technology", "Sub-Category": "Copiers", "Region": "Central", "returned_orders": 25, "revenue_lost": 166214.13}, {"Category": "Technology", "Sub-Category": "Machines", "Region": "Central", "returned_orders": 20, "revenue_lost": 165356.25}], "discount_band_return_rate": [{"discount_band": "40%+", "total_orders": 1158, "return_rate_pct": 39.29}, {"discount_band": "21-40%", "total_orders": 1449, "return_rate_pct": 29.33}, {"discount_band": "1-20%", "total_orders": 3326, "return_rate_pct": 18.7}, {"discount_band": "0% (No Discount)", "total_orders": 4061, "return_rate_pct": 12.07}]};
+
+Chart.defaults.color = '#8ba0c4';
+Chart.defaults.borderColor = '#223050';
+Chart.defaults.font.family = "-apple-system, Segoe UI, Roboto, sans-serif";
+
+function riskColor(pct){
+  if(pct >= 30) return '#ff5d5d';
+  if(pct >= 20) return '#ffb454';
+  return '#4fd1a5';
+}
+
+// ---- KPI cards ----
+const totalOrders = DATA.return_rate_by_category.reduce((a,c)=>a+c.total_orders,0);
+const totalReturned = DATA.return_rate_by_category.reduce((a,c)=>a+c.returned_orders,0);
+const overallRate = (100*totalReturned/totalOrders).toFixed(2);
+const totalRevenueLost = DATA.return_rate_by_subcategory.reduce((a,c)=>a+c.revenue_lost_to_returns,0);
+const worstSub = DATA.return_rate_by_subcategory[0];
+
+document.getElementById('kpiRow').innerHTML = `
+  <div class="kpi"><div class="label">Overall Return Rate</div><div class="value warn">${overallRate}%</div><div class="sub">${totalReturned.toLocaleString()} of ${totalOrders.toLocaleString()} orders</div></div>
+  <div class="kpi"><div class="label">Revenue Lost to Returns</div><div class="value risk">$${(totalRevenueLost/1000).toFixed(0)}K</div><div class="sub">across all sub-categories</div></div>
+  <div class="kpi"><div class="label">Highest Risk Sub-Category</div><div class="value risk">${worstSub["Sub-Category"]}</div><div class="sub">${worstSub.return_rate_pct}% return rate</div></div>
+  <div class="kpi"><div class="label">High-Risk Orders Flagged</div><div class="value ok">628</div><div class="sub">by SentinelReturn ML model</div></div>
+`;
+
+// ---- Category chart ----
+new Chart(document.getElementById('categoryChart'), {
+  type:'bar',
+  data:{
+    labels: DATA.return_rate_by_category.map(d=>d.Category),
+    datasets:[{
+      label:'Return Rate %',
+      data: DATA.return_rate_by_category.map(d=>d.return_rate_pct),
+      backgroundColor: DATA.return_rate_by_category.map(d=>riskColor(d.return_rate_pct)),
+      borderRadius: 6, maxBarThickness: 60
+    }]
+  },
+  options:{ plugins:{legend:{display:false}}, scales:{ y:{ grid:{color:'#1a2438'}, ticks:{callback:v=>v+'%'} }, x:{grid:{display:false}} } }
+});
+
+// ---- Discount chart ----
+new Chart(document.getElementById('discountChart'), {
+  type:'line',
+  data:{
+    labels: DATA.discount_band_return_rate.map(d=>d.discount_band),
+    datasets:[{
+      label:'Return Rate %',
+      data: DATA.discount_band_return_rate.map(d=>d.return_rate_pct),
+      borderColor:'#ff5d5d', backgroundColor:'rgba(255,93,93,0.15)',
+      fill:true, tension:0.35, pointRadius:5, pointBackgroundColor:'#ff5d5d'
+    }]
+  },
+  options:{ plugins:{legend:{display:false}}, scales:{ y:{ grid:{color:'#1a2438'}, ticks:{callback:v=>v+'%'} }, x:{grid:{display:false}} } }
+});
+
+// ---- Ship mode chart ----
+new Chart(document.getElementById('shipChart'), {
+  type:'doughnut',
+  data:{
+    labels: DATA.return_rate_by_ship_mode.map(d=>d["Ship Mode"]),
+    datasets:[{
+      data: DATA.return_rate_by_ship_mode.map(d=>d.return_rate_pct),
+      backgroundColor:['#5b8cff','#ffb454','#4fd1a5','#ff5d5d'],
+      borderColor:'#121a2b', borderWidth:3
+    }]
+  },
+  options:{ plugins:{legend:{position:'bottom', labels:{boxWidth:10, padding:14, font:{size:11}}}} }
+});
+
+// ---- Region/Segment filter + table ----
+const regions = ['All', ...new Set(DATA.return_rate_by_region_segment.map(d=>d.Region))];
+const filterDiv = document.getElementById('regionFilters');
+let activeRegion = 'All';
+
+function renderRegionTable(){
+  const tbody = document.querySelector('#regionTable tbody');
+  const rows = DATA.return_rate_by_region_segment.filter(d => activeRegion==='All' || d.Region===activeRegion);
+  tbody.innerHTML = rows.map(d => `
+    <tr>
+      <td>${d.Region}</td><td>${d.Segment}</td><td>${d.total_orders.toLocaleString()}</td>
+      <td>${d.return_rate_pct}%
+        <div class="risk-bar"><div class="risk-bar-fill" style="width:${d.return_rate_pct*2.5}%; background:${riskColor(d.return_rate_pct)}"></div></div>
+      </td>
+    </tr>`).join('');
+}
+
+regions.forEach(r=>{
+  const btn = document.createElement('button');
+  btn.className = 'filter-btn' + (r==='All' ? ' active' : '');
+  btn.textContent = r;
+  btn.onclick = () => {
+    activeRegion = r;
+    document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    renderRegionTable();
+  };
+  filterDiv.appendChild(btn);
+});
+renderRegionTable();
+
+// ---- Revenue lost table ----
+document.querySelector('#revenueTable tbody').innerHTML = DATA.top_10_products_by_revenue_lost.map(d => `
+  <tr>
+    <td>${d.Category}</td><td>${d["Sub-Category"]}</td><td>${d.Region}</td>
+    <td>${d.returned_orders}</td><td>$${d.revenue_lost.toLocaleString(undefined,{maximumFractionDigits:0})}</td>
+  </tr>`).join('');
+</script>
+</body>
+</html>
